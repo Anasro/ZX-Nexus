@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming Hub Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-theme">
+  <div id="login-screen" class="card glow-box">
+    <h1>Gaming Community Hub</h1>
+    <p>গল্প আর ভয়েস মেসেজে যুক্ত হতে লগইন করুন</p>
+    <button id="google-login-btn" class="btn neon-btn">Google দিয়ে লগইন করুন</button>
+  </div>
+
+  <div id="chat-screen" class="chat-container hidden">
+    <header class="chat-header glow-box">
+      <div class="user-info">
+        <img id="user-avatar" src="" alt="Avatar" class="avatar hidden" />
+        <span id="user-name">User</span>
+      </div>
+      <button id="logout-btn" class="btn small-btn">লগআউট</button>
+    </header>
+
+    <main id="messages-list" class="messages-list"></main>
+
+    <footer class="chat-footer glow-box">
+      <input id="message-input" type="text" placeholder="মেসেজ লিখুন..." autocomplete="off" />
+      <button id="send-btn" class="btn neon-btn">পাঠান</button>
+      <button id="record-btn" class="btn voice-btn">ভয়েস</button>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
