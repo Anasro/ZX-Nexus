@@ -21,13 +21,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-storage.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyC6-ofFL8yQkAKA25yO2ztMKnVS8MIW304",
+  authDomain: "zx-nexus.firebaseapp.com",
+  projectId: "zx-nexus",
+  storageBucket: "zx-nexus.firebasestorage.app",
+  messagingSenderId: "715370353882",
+  appId: "1:715370353882:web:5f00b7ce377cabb20581e3",
+  measurementId: "G-383V9G2M5Z"
 };
 
 const app = initializeApp(firebaseConfig);
